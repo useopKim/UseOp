@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 | Use-Op</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fffaf7;
+      --card: #ffffff;
+      --text: #222222;
+      --muted: #5c5c5c;
+      --accent: #d96b43;
+      --border: #eadfd9;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 12px;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--text);
+    }
+    .meta, .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .note {
+      background: #fff4ee;
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin-top: 16px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>개인정보처리방침</h1>
+    <p class="meta">
+      시행일자: <strong>2026-12-13</strong> | 운영/개발: <strong>Use-Op (useop Kim)</strong>
+    </p>
+
+    <p>
+      <strong>Use-Op</strong>(운영자: <strong>useop Kim</strong>, 이하 "개발자")은 이용자의 개인정보를 중요하게 생각하며,
+      관련 법령 및 Google Play 정책을 준수합니다. <strong>Use-Op</strong>는 "유용하게 쓰이고 즐겁게 작동하는(Use + Operation)
+      가벼운 경험"을 지향하는 개인 개발 브랜드로, 본 개인정보처리방침은 개발자가 제공하는
+      <strong>복숭아 팡!-숫자 합치기 퍼즐(Peach Pang! - Number Merge Puzzle)</strong>(패키지명: <code>com.useop.peachpuzzle</code>) 및
+      향후 개발자가 게시하는 동일 계열 모바일 게임·애플리케이션 서비스(이하 "서비스")에 적용됩니다.
+    </p>
+
+    <h2>1. 처리하는 정보 및 이용 목적</h2>
+    <p>서비스는 별도의 자체 회원 서버를 운영하지 않으며, 게임 기능 제공 및 이용자 편의성을 위해 아래와 같은 정보를 처리할 수 있습니다.</p>
+    <ul>
+      <li><strong>Google Play Games Services(GPGS) 연동 정보:</strong> Google Play 게임 로그인, 리더보드 점수/기록 등록 및 순위 조회, 클라우드 진행도 저장/불러오기 기능을 제공하기 위해 Google Play Games SDK를 통해 플레이어 식별자(게이머 ID 등), 표시 이름(닉네임), 게임 점수 및 진행 데이터가 Google Play 서비스와 연동될 수 있습니다.</li>
+      <li><strong>기기 로컬 저장 데이터:</strong> 최고 점수, 최고 스테이지, 설정 값, 미전송 점수 큐, 익명 식별자 등 게임 진행 상태 유지를 위해 기기 내부 저장소(예: <code>PlayerPrefs</code>, 로컬 파일)에 저장합니다.</li>
+      <li><strong>기기 및 진단 정보:</strong> 호환성 유지, 오류 분석 및 서비스 안정화 과정에서 기기 모델, OS 버전, 앱 버전, 네트워크 상태 또는 오류 로그가 처리될 수 있습니다.</li>
+    </ul>
+
+    <div class="note">
+      <strong>참고:</strong> 각 게임에서 광고 SDK, 분석 도구 등 추가 기능이 도입되는 경우, 해당 기능의 데이터 수집·이용 범위는 본 방침 및 각 게임의 Google Play 스토어 '데이터 안전' 항목에 맞게 안내합니다.
+    </div>
+
+    <h2>2. 개인정보의 제3자 제공 및 외부 서비스 처리</h2>
+    <p>
+      개발자는 이용자의 개인정보를 외부에 판매하거나 임의로 제공하지 않습니다.
+      다만, 로그인·리더보드·클라우드 저장 등 플랫폼 기능을 구현하기 위해 <strong>Google LLC</strong>의
+      Google Play Games Services 등 외부 플랫폼 인프라가 사용되며, 해당 서비스의 데이터 처리는
+      Google의 개인정보처리방침 및 관련 정책을 따릅니다.
+    </p>
+
+    <h2>3. 정보의 보관 및 파기</h2>
+    <ul>
+      <li><strong>기기 내 저장 정보:</strong> 앱 내 데이터 삭제 또는 앱 삭제 시 기기에서 제거됩니다.</li>
+      <li><strong>Google Play Games 서비스 데이터:</strong> Google 계정 및 Google Play 게임 서비스 설정/정책에 따라 관리되며, 이용자는 Google 계정 및 Play 게임 설정을 통해 연동 상태를 확인할 수 있습니다.</li>
+    </ul>
+
+    <h2>4. 이용자 권리 및 문의처</h2>
+    <p>
+      이용자는 개인정보 처리와 관련하여 문의하거나 관련 요청을 할 수 있으며, 개발자는 합리적인 기간 내에 확인 후 안내합니다.
+    </p>
+    <ul>
+      <li><strong>문의 이메일:</strong> <a href="mailto:useopcjjang@gmail.com">useopcjjang@gmail.com</a></li>
+    </ul>
+
+    <h2>5. 개인정보처리방침의 변경</h2>
+    <p>
+      법령이나 서비스 기능(예: 신규 게임 추가, 외부 SDK 변경 등)이 수정되는 경우 본 개인정보처리방침을 업데이트할 수 있으며, 중요한 변경 사항은 본 페이지를 통해 공지합니다.
+    </p>
+
+    <footer>
+      Use-Op · Google Play 스토어 등록정보 및 앱 안내용 개인정보처리방침입니다.
+    </footer>
+  </main>
+</body>
+</html>
